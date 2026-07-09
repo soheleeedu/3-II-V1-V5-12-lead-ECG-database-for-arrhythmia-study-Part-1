@@ -1,0 +1,12 @@
+R -Peak বের করতে হবে, কারণ - ফিচার ক্যালকুলেট করার জন্যে। R-R interval parameter/60= Heart Rate. 
+HRV Matrix
+(Time Domain Feature)
+1. SDNN
+2. RMSSD
+3. PNN50
+(Frequency Domain Feature)
+1. Low Frequency Power
+2. High Frequency Power
+3. Low to High frequency Power Ratio
+
+Subject ....(Time Domain Feature)........(Frequency Domain Feature)......... Label

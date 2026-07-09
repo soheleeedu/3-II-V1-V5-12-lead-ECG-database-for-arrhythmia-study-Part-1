@@ -1,0 +1,11 @@
+Disease,Samples in Test Set
+Atrial Fibrillation,114
+Atrial Flutter,540
+Atrial Tachycardia,1063
+Left Ventricular Hypertrophy,589
+ST Segment Abnormal,302
+ST-segment Depression,105
+Sinus Bradycardia,1550
+Sinus Tachycardia,486
+T Wave Abnormal,289
+Ventricular Tachycardia,241
